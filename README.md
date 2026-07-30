@@ -101,7 +101,7 @@ export function initNav() {
   var links = document.querySelectorAll(".nav-link");
   for (var i = 0; i < links.length; i++) {
     var href = links[i].getAttribute("href");
-    if (href === path) links[i].classList.add("active");
+    if (href === path) links[i].classList.add("active"); 
     else links[i].classList.remove("active");
   }
 }
